@@ -1,6 +1,6 @@
 
 
-## Gemacht:
+## Done:
 
 - Arduino (Spielerein)
 
@@ -14,7 +14,7 @@
 
 - VPN (WireGuard)
 
-## Machen:
+## TO-DO:
 
 - NAS (Firewall)
 
