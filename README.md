@@ -14,7 +14,7 @@
 
 - VPN (WireGuard)
 
-## TO-DO:
+## To-Do:
 
 - NAS (Firewall)
 
