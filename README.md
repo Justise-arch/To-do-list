@@ -1,6 +1,7 @@
 # My ideas
 Gemacht:
 Arduino (Spielerein)
+
 PC (Gebaut und Eingerichtet)
 NAS (Hardware)
 NAS (Software)
